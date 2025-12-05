@@ -1,0 +1,31 @@
+@charset "utf-8";
+/* CSS Document */
+
+/* Ajuste visual para la sección de columnas */
+.col-xl-4 {
+  border: 1px solid #eee;
+  padding: 20px;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+/* Efecto hover */
+.col-xl-4:hover {
+  transform: translateY(-5px);
+  background-color: #f7f7f7;
+}
+
+.container-fluid, .card-footer {
+background: #222;
+color: white;
+padding: 20px;
+text-align: center;
+vertical-align:baseline;	
+height: 150px;
+}
+
+.jumbotron {
+	background-color: #A5A2D8;
+}
+
+
